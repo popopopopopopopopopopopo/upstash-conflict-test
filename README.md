@@ -1,0 +1,2 @@
+## upstash-conflict-test
+perlやりたくないけど古いバージョンからUpstashへ接続するサンプル
